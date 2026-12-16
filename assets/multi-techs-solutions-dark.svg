@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 122" role="img" aria-labelledby="title">
+  <title id="title">Multi Techs Solutions</title>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2FC8CD"/>
+      <stop offset="1" stop-color="#7288D4"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#brand)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="8">
+    <path d="M88 13H8v100h98V42H37v50h49V66"/>
+    <path d="M22 72V27h41v42"/>
+  </g>
+  <g fill="url(#brand)">
+    <circle cx="88" cy="13" r="10"/>
+    <circle cx="22" cy="72" r="8.5"/>
+    <circle cx="63" cy="69" r="8.5"/>
+    <circle cx="86" cy="66" r="9"/>
+  </g>
+  <text x="128" y="64" fill="#FFFFFF" font-family="Sora, Inter, Arial, sans-serif" font-size="45" font-weight="700" textLength="364" lengthAdjust="spacing">MULTI TECHS</text>
+  <text x="129" y="111" fill="#E2E8F0" font-family="Sora, Inter, Arial, sans-serif" font-size="41" font-weight="400" textLength="363" lengthAdjust="spacing">SOLUTIONS</text>
+</svg>

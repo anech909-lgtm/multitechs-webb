@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title">
+  <title id="title">Multi Techs Solutions Integrated Technology Capabilities</title>
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#7C83F5"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0A1220" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="600" fill="#EEF6F8"/>
+  <g stroke="#0A1220" stroke-opacity=".05" stroke-width="1">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200"/>
+    <path d="M200 0v600M400 0v600M600 0v600M800 0v600M1000 0v600"/>
+  </g>
+  <g filter="url(#shadow)">
+    <!-- Left Card: Strategy & Architecture -->
+    <rect x="85" y="95" width="320" height="410" rx="22" fill="#FFFFFF" stroke="#0A1220" stroke-opacity=".08"/>
+    <rect x="118" y="132" width="136" height="28" rx="14" fill="#E6FAF7"/>
+    <circle cx="136" cy="146" r="5" fill="#0F766E"/>
+    <rect x="150" y="141" width="84" height="10" rx="5" fill="#0F766E" fill-opacity=".8"/>
+    <rect x="118" y="186" width="210" height="16" rx="8" fill="#0A1220" fill-opacity=".85"/>
+    <rect x="118" y="216" width="160" height="12" rx="6" fill="#42536B" fill-opacity=".45"/>
+    <rect x="118" y="260" width="254" height="64" rx="12" fill="#F5F9FB"/>
+    <rect x="136" y="278" width="160" height="10" rx="5" fill="#0A1220" fill-opacity=".8"/>
+    <rect x="136" y="298" width="210" height="8" rx="4" fill="#2DD4BF"/>
+    <rect x="118" y="340" width="254" height="64" rx="12" fill="#F5F9FB"/>
+    <rect x="136" y="358" width="144" height="10" rx="5" fill="#0A1220" fill-opacity=".8"/>
+    <rect x="136" y="378" width="190" height="8" rx="4" fill="#7C83F5"/>
+    <rect x="118" y="428" width="254" height="42" rx="11" fill="url(#brandGrad)"/>
+
+    <!-- Center Card: Engineering & Cloud -->
+    <rect x="440" y="70" width="320" height="460" rx="22" fill="#0A1220"/>
+    <circle cx="476" cy="108" r="5" fill="#2DD4BF"/>
+    <circle cx="494" cy="108" r="5" fill="#7C83F5"/>
+    <circle cx="512" cy="108" r="5" fill="#64748B"/>
+    <rect x="472" y="144" width="140" height="12" rx="6" fill="#2DD4BF"/>
+    <rect x="492" y="172" width="200" height="10" rx="5" fill="#E2E8F0" fill-opacity=".8"/>
+    <rect x="492" y="196" width="168" height="10" rx="5" fill="#7C83F5"/>
+    <rect x="472" y="220" width="110" height="10" rx="5" fill="#E2E8F0" fill-opacity=".55"/>
+    <rect x="472" y="264" width="256" height="130" rx="14" fill="#111C2E" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <polyline points="494,366 534,342 574,352 614,312 654,322 702,290" fill="none" stroke="url(#brandGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="614" cy="312" r="6" fill="#2DD4BF"/>
+    <circle cx="702" cy="290" r="6" fill="#7C83F5"/>
+    <rect x="472" y="422" width="120" height="36" rx="10" fill="#111C2E" stroke="#2DD4BF" stroke-opacity=".4"/>
+    <rect x="608" y="422" width="120" height="36" rx="10" fill="#111C2E" stroke="#7C83F5" stroke-opacity=".4"/>
+    <rect x="472" y="476" width="256" height="22" rx="11" fill="url(#brandGrad)" opacity=".9"/>
+
+    <!-- Right Card: Security & Automation -->
+    <rect x="795" y="95" width="320" height="410" rx="22" fill="#FFFFFF" stroke="#0A1220" stroke-opacity=".08"/>
+    <rect x="828" y="132" width="152" height="28" rx="14" fill="#EEF0FA"/>
+    <circle cx="846" cy="146" r="5" fill="#5265B0"/>
+    <rect x="860" y="141" width="100" height="10" rx="5" fill="#5265B0" fill-opacity=".85"/>
+    <circle cx="955" cy="252" r="58" fill="#E6FAF7"/>
+    <circle cx="955" cy="252" r="34" fill="url(#brandGrad)"/>
+    <path d="M942 252l9 9 18-19" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="832" y="340" width="246" height="14" rx="7" fill="#0A1220" fill-opacity=".85"/>
+    <rect x="858" y="368" width="194" height="10" rx="5" fill="#42536B" fill-opacity=".45"/>
+    <rect x="832" y="408" width="246" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="832" y="408" width="210" height="12" rx="6" fill="url(#brandGrad)"/>
+    <rect x="832" y="440" width="246" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="832" y="440" width="176" height="12" rx="6" fill="#7C83F5"/>
+  </g>
+</svg>

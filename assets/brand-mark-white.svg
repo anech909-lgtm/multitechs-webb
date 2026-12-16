@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Multi Techs Solutions circuit mark</title>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="8">
+    <path d="M90 14H12v96h96V42H40v48h48V65"/>
+    <path d="M26 71V27h40v41"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="90" cy="14" r="10"/>
+    <circle cx="26" cy="71" r="8.5"/>
+    <circle cx="66" cy="68" r="8.5"/>
+    <circle cx="88" cy="65" r="9"/>
+  </g>
+</svg>

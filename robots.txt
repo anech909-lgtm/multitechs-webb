@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# AI-readable site summary: https://www.multitechssolutions.com/llms.txt
+Sitemap: https://www.multitechssolutions.com/sitemap.xml

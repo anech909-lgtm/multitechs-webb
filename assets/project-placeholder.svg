@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title">
+  <title id="title">Abstract technology illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35C6D8"/>
+      <stop offset="1" stop-color="#7487D6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".68"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="#F5F7FA"/>
+  <circle cx="950" cy="90" r="360" fill="url(#bg)" opacity=".18"/>
+  <circle cx="160" cy="670" r="360" fill="url(#bg)" opacity=".16"/>
+  <g fill="none" stroke="url(#bg)" stroke-width="4" opacity=".8">
+    <path d="M170 350h210v-130h170m0 0v180h200v-90h190"/>
+    <path d="M270 490h190v-80h140m0 0v150h260"/>
+    <path d="M580 220v-90h140"/>
+  </g>
+  <g fill="url(#panel)" stroke="#7487D6" stroke-opacity=".28" stroke-width="3">
+    <rect x="380" y="170" width="360" height="330" rx="28"/>
+    <rect x="445" y="240" width="230" height="28" rx="14"/>
+    <rect x="445" y="302" width="180" height="20" rx="10" opacity=".8"/>
+    <rect x="445" y="352" width="205" height="20" rx="10" opacity=".8"/>
+    <rect x="445" y="415" width="125" height="34" rx="17"/>
+  </g>
+  <g fill="#35C6D8">
+    <circle cx="380" cy="220" r="10"/><circle cx="550" cy="220" r="10"/>
+    <circle cx="750" cy="400" r="10"/><circle cx="940" cy="310" r="10"/>
+    <circle cx="460" cy="410" r="10"/><circle cx="720" cy="560" r="10"/>
+    <circle cx="720" cy="130" r="10"/>
+  </g>
+</svg>

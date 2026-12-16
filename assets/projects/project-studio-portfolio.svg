@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title">
+  <title id="title">Architecture Studio Editorial Portfolio &amp; Client Portal Preview</title>
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35C6D8"/>
+      <stop offset="1" stop-color="#7487D6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0B0B0F" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="#F5F7FA"/>
+  <g filter="url(#shadow)">
+    <rect x="115" y="90" width="970" height="570" rx="22" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <!-- Editorial split layout -->
+    <rect x="155" y="135" width="380" height="480" rx="16" fill="#F8FAFC"/>
+    <rect x="190" y="185" width="220" height="22" rx="11" fill="#0B0B0F" fill-opacity=".85"/>
+    <rect x="190" y="222" width="170" height="22" rx="11" fill="#0B0B0F" fill-opacity=".75"/>
+    <rect x="190" y="268" width="290" height="12" rx="6" fill="#475467" fill-opacity=".45"/>
+    <rect x="190" y="292" width="250" height="12" rx="6" fill="#475467" fill-opacity=".4"/>
+    <rect x="190" y="340" width="150" height="38" rx="10" fill="url(#brandGrad)"/>
+
+    <!-- Architectural elevation wireframe -->
+    <rect x="190" y="420" width="310" height="160" rx="12" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <path d="M220 550h250M245 550v-80l75-35 75 35v80M320 435v115" fill="none" stroke="url(#brandGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Right gallery cards -->
+    <rect x="565" y="135" width="480" height="230" rx="16" fill="#E7F8FA" stroke="#35C6D8" stroke-opacity=".35"/>
+    <rect x="605" y="175" width="170" height="150" rx="12" fill="#FFFFFF" opacity=".88"/>
+    <rect x="795" y="175" width="210" height="150" rx="12" fill="#FFFFFF" opacity=".65"/>
+    <rect x="565" y="390" width="228" height="225" rx="16" fill="#EEF0FA"/>
+    <rect x="817" y="390" width="228" height="225" rx="16" fill="#F8FAFC" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <rect x="845" y="425" width="140" height="14" rx="7" fill="#0B0B0F" fill-opacity=".8"/>
+    <rect x="845" y="454" width="170" height="10" rx="5" fill="#475467" fill-opacity=".45"/>
+    <rect x="845" y="490" width="170" height="12" rx="6" fill="url(#brandGrad)"/>
+    <rect x="845" y="520" width="130" height="12" rx="6" fill="#E2E8F0"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title">
+  <title id="title">B2B Wholesale Ordering Portal &amp; Tiered Catalog Preview</title>
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35C6D8"/>
+      <stop offset="1" stop-color="#7487D6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0B0B0F" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="#F5F7FA"/>
+  <circle cx="960" cy="140" r="240" fill="#35C6D8" opacity=".12"/>
+  <circle cx="220" cy="620" r="240" fill="#7487D6" opacity=".12"/>
+  <g filter="url(#shadow)">
+    <rect x="120" y="95" width="960" height="560" rx="22" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <rect x="160" y="135" width="230" height="18" rx="9" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="850" y="132" width="190" height="36" rx="10" fill="url(#brandGrad)"/>
+    <!-- Bulk SKU rows -->
+    <rect x="160" y="196" width="880" height="56" rx="12" fill="#F8FAFC"/>
+    <rect x="184" y="218" width="140" height="12" rx="6" fill="#0B0B0F" fill-opacity=".8"/>
+    <rect x="400" y="218" width="110" height="12" rx="6" fill="#475467" fill-opacity=".5"/>
+    <rect x="640" y="214" width="90" height="20" rx="10" fill="#E7F8FA"/>
+    <rect x="880" y="212" width="130" height="24" rx="8" fill="#35C6D8" fill-opacity=".2"/>
+
+    <rect x="160" y="270" width="880" height="56" rx="12" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".06"/>
+    <rect x="184" y="292" width="160" height="12" rx="6" fill="#0B0B0F" fill-opacity=".8"/>
+    <rect x="400" y="292" width="124" height="12" rx="6" fill="#475467" fill-opacity=".5"/>
+    <rect x="640" y="288" width="90" height="20" rx="10" fill="#EEF0FA"/>
+    <rect x="880" y="286" width="130" height="24" rx="8" fill="#7487D6" fill-opacity=".2"/>
+
+    <rect x="160" y="344" width="880" height="56" rx="12" fill="#F8FAFC"/>
+    <rect x="184" y="366" width="150" height="12" rx="6" fill="#0B0B0F" fill-opacity=".8"/>
+    <rect x="400" y="366" width="104" height="12" rx="6" fill="#475467" fill-opacity=".5"/>
+    <rect x="640" y="362" width="90" height="20" rx="10" fill="#E7F8FA"/>
+    <rect x="880" y="360" width="130" height="24" rx="8" fill="#35C6D8" fill-opacity=".2"/>
+
+    <!-- Order summary strip -->
+    <rect x="160" y="438" width="520" height="170" rx="16" fill="#F8FAFC" stroke="#0B0B0F" stroke-opacity=".06"/>
+    <rect x="190" y="470" width="210" height="16" rx="8" fill="#0B0B0F" fill-opacity=".82"/>
+    <rect x="190" y="502" width="320" height="12" rx="6" fill="#475467" fill-opacity=".45"/>
+    <rect x="190" y="534" width="280" height="12" rx="6" fill="#475467" fill-opacity=".35"/>
+
+    <rect x="708" y="438" width="332" height="170" rx="16" fill="#E7F8FA" stroke="#35C6D8" stroke-opacity=".35"/>
+    <rect x="738" y="470" width="160" height="16" rx="8" fill="#176975" fill-opacity=".85"/>
+    <rect x="738" y="504" width="110" height="24" rx="8" fill="#0B0B0F" fill-opacity=".85"/>
+    <rect x="738" y="546" width="272" height="36" rx="10" fill="url(#brandGrad)"/>
+  </g>
+</svg>

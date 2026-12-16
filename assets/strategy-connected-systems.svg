@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title">
+  <title id="title">Connected Technology Systems Diagram</title>
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#35C6D8"/>
+      <stop offset="1" stop-color="#7487D6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0B0B0F" flood-opacity=".07"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="500" fill="#F5F7FA"/>
+  <g stroke="#0B0B0F" stroke-opacity=".045" stroke-width="1">
+    <path d="M0 100h1200M0 200h1200M0 300h1200M0 400h1200"/>
+    <path d="M150 0v500M300 0v500M450 0v500M600 0v500M750 0v500M900 0v500M1050 0v500"/>
+  </g>
+  <path d="M160 250 C280 250, 290 165, 420 165 C540 165, 560 250, 680 250 C800 250, 820 325, 940 325 L1060 325" fill="none" stroke="url(#brandGrad)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 250 C280 250, 300 335, 420 335 C540 335, 560 250, 680 250 C800 250, 820 175, 940 175 L1060 175" fill="none" stroke="url(#brandGrad)" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round" opacity=".65"/>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="175" width="210" height="150" rx="18" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <circle cx="122" cy="218" r="16" fill="#E7F8FA"/>
+    <circle cx="122" cy="218" r="7" fill="#35C6D8"/>
+    <rect x="150" y="210" width="110" height="14" rx="7" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="106" y="258" width="154" height="10" rx="5" fill="#475467" fill-opacity=".4"/>
+    <rect x="106" y="280" width="120" height="10" rx="5" fill="#35C6D8" fill-opacity=".6"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="360" y="95" width="210" height="140" rx="18" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <rect x="386" y="122" width="120" height="14" rx="7" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="386" y="150" width="156" height="10" rx="5" fill="#475467" fill-opacity=".4"/>
+    <rect x="386" y="176" width="156" height="28" rx="8" fill="#E7F8FA"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="360" y="265" width="210" height="140" rx="18" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <rect x="386" y="292" width="132" height="14" rx="7" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="386" y="320" width="156" height="10" rx="5" fill="#475467" fill-opacity=".4"/>
+    <rect x="386" y="346" width="156" height="28" rx="8" fill="#EEF0FA"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="635" y="170" width="220" height="160" rx="20" fill="#FFFFFF" stroke="#35C6D8" stroke-opacity=".5" stroke-width="2"/>
+    <circle cx="745" cy="224" r="24" fill="url(#brandGrad)"/>
+    <path d="M736 224l6 6 12-13" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="680" y="268" width="130" height="14" rx="7" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="698" y="294" width="94" height="10" rx="5" fill="#176975" fill-opacity=".6"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="920" y="110" width="200" height="130" rx="18" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <rect x="946" y="138" width="118" height="14" rx="7" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="946" y="168" width="148" height="10" rx="5" fill="#35C6D8"/>
+    <rect x="946" y="192" width="112" height="10" rx="5" fill="#475467" fill-opacity=".4"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="920" y="260" width="200" height="130" rx="18" fill="#FFFFFF" stroke="#0B0B0F" stroke-opacity=".08"/>
+    <rect x="946" y="288" width="128" height="14" rx="7" fill="#0B0B0F" fill-opacity=".84"/>
+    <rect x="946" y="318" width="148" height="10" rx="5" fill="#7487D6"/>
+    <rect x="946" y="342" width="120" height="10" rx="5" fill="#475467" fill-opacity=".4"/>
+  </g>
+</svg>
