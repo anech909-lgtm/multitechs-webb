@@ -1,0 +1,61 @@
+/* Neutral frosted glass with a restrained logo-aqua undertone. */
+:root{
+  --nav-glass: 228, 240, 241;
+  --nav-aqua: 79, 195, 202;
+  --nav-ink: #132f3b;
+  --nav-secondary: #304852;
+  --nav-focus: #205b66;
+  --nav-line: rgba(39,69,78,.15);
+  --nav-hover: rgba(var(--nav-aqua),.12);
+}
+.nav-dropdown,
+.mobile-nav .menu{
+  background-color: rgba(var(--nav-glass),.77);
+  backdrop-filter: blur(34px) saturate(95%);
+  -webkit-backdrop-filter: blur(34px) saturate(95%);
+  color:var(--nav-ink);
+  border-color:rgba(255,255,255,.68);
+  box-shadow:0 22px 56px rgba(10,38,48,.16),inset 0 1px 0 rgba(255,255,255,.48);
+}
+.mega-head{border-color:var(--nav-line)}
+.mega-head strong{color:var(--nav-ink)}
+.nav-dropdown .nav-all{color:var(--nav-ink)}
+.nav-dropdown .nav-all:hover,.nav-dropdown .nav-all:focus-visible{
+  color:var(--nav-ink);background:var(--nav-hover)
+}
+.mega-col{
+  background:rgba(255,255,255,.23);
+  border-color:rgba(255,255,255,.55)
+}
+.mega-col>p{color:var(--nav-secondary)}
+.nav-dropdown .mega-link{color:var(--nav-ink)}
+.mega-link small{color:var(--nav-secondary)}
+.mega-link i{color:var(--nav-focus)}
+.nav-dropdown .mega-link:hover,.nav-dropdown .mega-link:focus-visible,.nav-dropdown .mega-link[aria-current]{
+  background:var(--nav-hover);color:var(--nav-ink)
+}
+.nav-dropdown a:focus-visible,.mobile-nav a:focus-visible,.mobile-subnav summary:focus-visible{
+  outline-color:var(--nav-focus)
+}
+.mobile-nav .menu{
+  background-color:rgba(var(--nav-glass),.87)
+}
+.mobile-nav .menu>a,.mobile-subnav>summary{
+  color:var(--nav-ink);border-bottom-color:var(--nav-line)
+}
+.mobile-subnav>summary span{color:var(--nav-focus)}
+.mobile-subnav>summary:hover,.mobile-subnav>summary:focus-visible,.mobile-subnav[open]>summary{
+  background:rgba(var(--nav-aqua),.10);color:var(--nav-ink)
+}
+.mobile-subnav-links{
+  border-left-color:rgba(39,69,78,.23)
+}
+.mobile-subnav-links a,.mobile-subnav-links .nav-all{
+  color:var(--nav-ink)
+}
+.mobile-nav .menu a:hover,.mobile-nav .menu a:focus-visible,.mobile-nav .menu a[aria-current]{
+  color:var(--nav-ink);background:var(--nav-hover)
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .nav-dropdown,.mobile-nav .menu{background-color:rgb(228,240,241)}
+}
