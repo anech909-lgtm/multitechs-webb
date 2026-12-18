@@ -6,16 +6,31 @@
   "redirects": [
     {
       "source": "/creative-services",
-      "destination": "/services/software-development/",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/creative-services/",
+      "destination": "/services/digital-platforms/",
       "permanent": true
     },
     {
       "source": "/digital-marketing",
-      "destination": "/services/it-consulting/",
+      "destination": "/services/web-presence-content/",
+      "permanent": true
+    },
+    {
+      "source": "/digital-marketing/",
+      "destination": "/services/web-presence-content/",
       "permanent": true
     },
     {
       "source": "/sales-funnel-optimization",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-funnel-optimization/",
       "destination": "/services/digital-platforms/",
       "permanent": true
     },
@@ -25,7 +40,17 @@
       "permanent": true
     },
     {
+      "source": "/crm-business-systems/",
+      "destination": "/services/business-systems-crm/",
+      "permanent": true
+    },
+    {
       "source": "/ai-automation",
+      "destination": "/services/ai-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-automation/",
       "destination": "/services/ai-automation/",
       "permanent": true
     },
@@ -35,12 +60,27 @@
       "permanent": true
     },
     {
+      "source": "/web-development/",
+      "destination": "/services/web-development/",
+      "permanent": true
+    },
+    {
       "source": "/lead-generation",
-      "destination": "/services/cybersecurity/",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/lead-generation/",
+      "destination": "/services/digital-platforms/",
       "permanent": true
     },
     {
       "source": "/seo",
+      "destination": "/services/web-presence-content/",
+      "permanent": true
+    },
+    {
+      "source": "/seo/",
       "destination": "/services/web-presence-content/",
       "permanent": true
     }
