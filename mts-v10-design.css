@@ -438,3 +438,17 @@ p{font-size:inherit}strong{font-weight:620}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.hero-render img,.reveal-pending{transform:none!important}}
 .case-visual.case-art-assistant{background:#122b42}.case-visual.case-art-crm{background:#234255}.case-visual.case-art-retail{background:#18354c}
 @media(max-width:800px) and (min-width:651px){.hero-slide .hero-copy{padding-left:25px}.hero-slider .hero-copy>p{font-size:16px}.nav-inner{height:72px}}
+/* Finish details identified in the live preview: contained art and padded overviews. */
+.case-visual img{position:absolute;inset:0;width:100%;height:100%;padding:12px 18px;object-fit:contain}
+.case-summary{padding:clamp(22px,3vw,38px);background:#fff;gap:clamp(24px,4vw,54px)}
+.case-summary .case-kind{margin-bottom:10px}
+.case-summary dl{border-top:0;background:#f3f7fa;border-radius:15px;padding:9px 18px}
+.case-summary dl div:last-child{border-bottom:0}
+.mobile-nav>summary{border-radius:12px}
+.mobile-nav .menu{border-radius:16px}
+@media(max-width:650px){
+ .hero-render{display:block;padding:0}
+ .hero-render img{position:absolute;inset:0;width:100%;height:100%;max-height:100%;padding:14px 22px 22px;object-fit:contain}
+ .case-visual img{padding:10px 12px}
+ .case-summary{padding:20px;gap:25px}
+}

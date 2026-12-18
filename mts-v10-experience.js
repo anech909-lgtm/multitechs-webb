@@ -10,6 +10,8 @@
  document.addEventListener('click',e=>menus.forEach(m=>{if(m.open&&!m.contains(e.target))m.open=false}));
  const carousel=document.querySelector('.home-hero');
  if(carousel){
+  // Avoid blank-image transitions when changing slides.
+  for(const file of ['automation','cloud']){const image=new Image();image.fetchPriority='low';image.src='/mts-v10-bg-'+file+'.webp'}
   const slides=[...carousel.querySelectorAll('[data-slide]')],tabs=[...carousel.querySelectorAll('[data-slide-to]')],pause=carousel.querySelector('[data-pause]');
   let index=0,playing=!reduced.matches&&!matchMedia("(max-width:720px)").matches,timer=null,hover=false,focus=false;
   function display(i){index=(i+slides.length)%slides.length;carousel.dataset.theme=String(index);slides.forEach((s,n)=>{s.hidden=n!==index;s.classList.remove('is-entering');if(n===index){requestAnimationFrame(()=>s.classList.add('is-entering'))}});tabs.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===index)));}
@@ -64,7 +66,7 @@
   if(!buttons.length)return;
   explorer.parentElement.classList.add('is-enhanced');
   const choose=(button)=>{buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));panels.forEach(p=>{p.hidden=p.dataset.capPanel!==button.dataset.capability;if(!p.hidden){p.classList.remove('panel-in');requestAnimationFrame(()=>p.classList.add('panel-in'));p.querySelector('canvas')?.dispatchEvent(new Event('art-refresh'))}})};
-  buttons.forEach((b,i)=>{b.addEventListener('click',()=>choose(b));b.addEventListener('keydown',e=>{if(!['ArrowUp','ArrowDown','Home','End'].includes(e.key))return;e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowDown'?1:-1)+buttons.length)%buttons.length;buttons[n].focus();choose(buttons[n])})});
+  buttons.forEach((b,i)=>{b.addEventListener('click',()=>{choose(b);if(matchMedia('(max-width:650px)').matches){const active=panels.find(p=>!p.hidden);active?.scrollIntoView({block:'start',behavior:reduced.matches?'auto':'smooth'})}});b.addEventListener('keydown',e=>{if(!['ArrowUp','ArrowDown','Home','End'].includes(e.key))return;e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowDown'?1:-1)+buttons.length)%buttons.length;buttons[n].focus();choose(buttons[n])})});
  });
  // Perspective response is local to each artwork so text never shifts or overlaps.
  for(const fig of document.querySelectorAll('[data-tilt]')){
