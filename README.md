@@ -18,8 +18,8 @@ The local static server is for visual review only. The first-party enquiry API r
 
 39 page templates (37 indexable), including nine detailed service pages, six industry pages, six solution scenarios, company and partnership pages, contact, insights, legal pages, sitemap, canonical metadata and legacy redirects.
 
-- Current layout and styling: `mts-v9-enterprise-final.css`
-- Menu, banner, motion and enquiry interactions: `mts-v9-experience.js`
+- Current layout and styling: `mts-v9-enterprise-release.css`
+- Menu, banner, motion and enquiry interactions: `mts-v9-release.js`
 - The content modules imported by `mts-v9-build.mjs` are the source of the service, industry and scenario descriptions. Never represent a proposed scenario as a completed client engagement without approved evidence.
 - Photography credits: `mts-v9-photo-credits.txt`. The photos are licensed editorial context, not representations of company premises, staff or clients.
 
