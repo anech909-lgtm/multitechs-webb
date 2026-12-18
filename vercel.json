@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "node mts-build.mjs",
+  "buildCommand": "node mts-v3-build.mjs",
   "outputDirectory": "redesign-dist",
   "trailingSlash": true,
   "redirects": [
@@ -92,6 +92,16 @@
     {
       "source": "/growth-strategy/",
       "destination": "/approach/",
+      "permanent": true
+    },
+    {
+      "source": "/work/whatsapp-ai-sales-assistant",
+      "destination": "/work/appointment-assistant/",
+      "permanent": true
+    },
+    {
+      "source": "/work/whatsapp-ai-sales-assistant/",
+      "destination": "/work/appointment-assistant/",
       "permanent": true
     }
   ],
