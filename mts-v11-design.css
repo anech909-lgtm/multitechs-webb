@@ -518,3 +518,8 @@ p{font-size:inherit}strong{font-weight:620}
 @media(max-width:800px){.hero-render{padding:4px 6px 35px}.elastic-controls{bottom:9px}.capability-panel>.tech-render{min-height:170px}}
 @media(max-width:650px){.hero-render{display:flex;height:clamp(230px,65vw,315px);padding:3px 8px 36px}.hero-render .hero-rest{padding:0 8px}.elastic-controls{bottom:10px}.capability-panel>.tech-render{aspect-ratio:1.9;min-height:0}.engineering-notes .tech-render{aspect-ratio:1.8;min-height:0}.hero-aside .tech-render{min-height:0}.nav-dropdown{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-render .hero-rest{transform:none!important}.nav-group[open] .nav-dropdown{animation:none}}
+
+/* Prevent intrinsic aspect-ratio sizing from widening the tablet integration column. */
+.engineering-notes{min-width:0}
+.engineering-notes .tech-render{width:100%;max-width:100%;height:clamp(165px,18vw,260px);min-height:0;aspect-ratio:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.engineering-notes .tech-render img{min-width:0;max-width:100%}

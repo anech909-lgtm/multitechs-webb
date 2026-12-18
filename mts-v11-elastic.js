@@ -79,7 +79,7 @@
    gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clearColor(0,0,0,0);
    Object.assign(s,{gl,prog,model,uniforms,ready:true});
    canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();s.ready=false;f.classList.remove('webgl-ready');f.dataset.engine='image';wake()});
-  }catch{f.dataset.engine='image'}finally{s.loading=false;wake()}
+  }catch(err){f.dataset.engine='image';f.dataset.engineDetail=String(err?.message||'3D initialisation unavailable').slice(0,120)}finally{s.loading=false;wake()}
   return s;
  }
  function draw(f,s){
