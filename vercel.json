@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "node mts-v4-build.mjs",
+  "buildCommand": "node mts-v5-build.mjs",
   "outputDirectory": "redesign-dist",
   "trailingSlash": true,
   "redirects": [
@@ -106,15 +106,6 @@
     }
   ],
   "headers": [
-    {
-      "source": "/sculptures/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
     {
       "source": "/mts-(.*)",
       "headers": [
