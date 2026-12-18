@@ -1,4 +1,4 @@
-export const company = {name:'Multi Techs Solutions', domain:'https://multitechssolutions.com', email:'info@multitechsolutions.com', phone:'+92 314 6397153', tel:'+923146397153', whatsapp:'https://wa.me/923146397153'};
+export const company = {name:'Multi Techs Solutions', domain:'https://multitechssolutions.com', email:'info@multitechssolutions.com', phone:'+92 314 6397153', tel:'+923146397153', whatsapp:'https://wa.me/923146397153'};
 export const services = [
 {
  slug:'software-development', old:'/creative-services/', name:'Custom software development', short:'Build new applications or improve the ones your business already depends on.', title:'Software built around the way your business works', intro:'When off-the-shelf software forces your people to work around its limitations, the cost appears in lost time, duplicate records and unreliable reporting. We design and build custom applications that make those processes explicit, connecting the interface, business logic and data into a coherent system.',

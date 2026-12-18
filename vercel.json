@@ -6,22 +6,22 @@
   "redirects": [
     {
       "source": "/creative-services",
-      "destination": "/services/digital-platforms/",
+      "destination": "/services/software-development/",
       "permanent": true
     },
     {
       "source": "/creative-services/",
-      "destination": "/services/digital-platforms/",
+      "destination": "/services/software-development/",
       "permanent": true
     },
     {
       "source": "/digital-marketing",
-      "destination": "/services/web-presence-content/",
+      "destination": "/services/it-consulting/",
       "permanent": true
     },
     {
       "source": "/digital-marketing/",
-      "destination": "/services/web-presence-content/",
+      "destination": "/services/it-consulting/",
       "permanent": true
     },
     {
@@ -66,12 +66,12 @@
     },
     {
       "source": "/lead-generation",
-      "destination": "/services/digital-platforms/",
+      "destination": "/services/cybersecurity/",
       "permanent": true
     },
     {
       "source": "/lead-generation/",
-      "destination": "/services/digital-platforms/",
+      "destination": "/services/cybersecurity/",
       "permanent": true
     },
     {
@@ -86,12 +86,12 @@
     },
     {
       "source": "/growth-strategy",
-      "destination": "/services/it-consulting/",
+      "destination": "/approach/",
       "permanent": true
     },
     {
       "source": "/growth-strategy/",
-      "destination": "/services/it-consulting/",
+      "destination": "/approach/",
       "permanent": true
     }
   ],
