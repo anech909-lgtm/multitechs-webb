@@ -83,6 +83,16 @@
       "source": "/seo/",
       "destination": "/services/web-presence-content/",
       "permanent": true
+    },
+    {
+      "source": "/growth-strategy",
+      "destination": "/services/it-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/growth-strategy/",
+      "destination": "/services/it-consulting/",
+      "permanent": true
     }
   ],
   "headers": [
