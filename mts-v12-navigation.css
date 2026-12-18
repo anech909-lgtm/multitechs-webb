@@ -1,0 +1,60 @@
+/* Brand-matched aqua glass. Layer over the existing interaction and layout rules. */
+:root{
+  --nav-aqua: 79, 195, 202;
+  --nav-ink: #082d39;
+  --nav-secondary: #0b333e;
+  --nav-focus: #06495b;
+  --nav-line: rgba(6,58,71,.18);
+  --nav-hover: rgba(242,255,255,.42);
+}
+.nav-dropdown,
+.mobile-nav .menu{
+  background-color: rgba(var(--nav-aqua),.87);
+  backdrop-filter: blur(30px) saturate(125%);
+  -webkit-backdrop-filter: blur(30px) saturate(125%);
+  color:var(--nav-ink);
+  border-color:rgba(219,255,255,.56);
+  box-shadow:0 24px 66px rgba(5,43,53,.24),inset 0 1px 0 rgba(244,255,255,.38);
+}
+.mega-head{border-color:var(--nav-line)}
+.mega-head strong{color:var(--nav-ink)}
+.nav-dropdown .nav-all{color:var(--nav-ink)}
+.nav-dropdown .nav-all:hover,.nav-dropdown .nav-all:focus-visible{
+  color:var(--nav-ink);background:var(--nav-hover)
+}
+.mega-col{
+  background:rgba(245,255,255,.14);
+  border-color:rgba(239,255,255,.43)
+}
+.mega-col>p{color:var(--nav-secondary)}
+.nav-dropdown .mega-link{color:var(--nav-ink)}
+.mega-link small{color:var(--nav-secondary)}
+.mega-link i{color:var(--nav-focus)}
+.nav-dropdown .mega-link:hover,.nav-dropdown .mega-link:focus-visible,.nav-dropdown .mega-link[aria-current]{
+  background:var(--nav-hover);color:var(--nav-ink)
+}
+.nav-dropdown a:focus-visible,.mobile-nav a:focus-visible,.mobile-subnav summary:focus-visible{
+  outline-color:var(--nav-focus)
+}
+.mobile-nav .menu{
+  background-color:rgba(var(--nav-aqua),.93)
+}
+.mobile-nav .menu>a,.mobile-subnav>summary{
+  color:var(--nav-ink);border-bottom-color:var(--nav-line)
+}
+.mobile-subnav>summary span{color:var(--nav-focus)}
+.mobile-subnav>summary:hover,.mobile-subnav>summary:focus-visible,.mobile-subnav[open]>summary{
+  background:rgba(245,255,255,.24);color:var(--nav-ink)
+}
+.mobile-subnav-links{
+  border-left-color:rgba(6,58,71,.34)
+}
+.mobile-subnav-links a,.mobile-subnav-links .nav-all{
+  color:var(--nav-ink)
+}
+.mobile-nav .menu a:hover,.mobile-nav .menu a:focus-visible,.mobile-nav .menu a[aria-current]{
+  color:var(--nav-ink);background:var(--nav-hover)
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .nav-dropdown,.mobile-nav .menu{background-color:rgb(79,195,202)}
+}
