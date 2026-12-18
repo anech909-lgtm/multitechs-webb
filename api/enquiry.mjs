@@ -1,4 +1,7 @@
 import {randomUUID, createHash} from 'node:crypto';
+import {countryCodes} from '../mts-v8-countries.mjs';
+const regions=new Intl.DisplayNames(['en'],{type:'region'});
+const countryNames=new Set(countryCodes.map(c=>regions.of(c)));
 
 const RECIPIENT='info@multitechssolutions.com';
 const limits={name:150,email:254,company:180,phone:80,website:254,country:120,service:130,timeline:80,budget:80,partnership_model:140,engagement:100,requirements:5000};
@@ -28,10 +31,11 @@ export function validate(raw){
  if(raw._honey)return err('Please complete the form manually.');
  if(raw.privacy_acknowledged!=='yes')return err('Please acknowledge the privacy notice.');
  const keys=kind==='partnership'?['name','email','company','phone','website','country','partnership_model','engagement','requirements']:['name','email','company','phone','website','country','service','timeline','budget','requirements'];
- const required=kind==='partnership'?['name','email','company','country','partnership_model','engagement','requirements']:['name','email','company','service','requirements'];
+ const required=kind==='partnership'?['name','email','company','country','partnership_model','engagement','requirements']:['name','email','company','country','service','requirements'];
  const data={};
  for(const key of keys){const value=raw[key]??'';if(typeof value!=='string'||value.length>limits[key])return err('Please check the '+labels[key].toLowerCase()+' field.');data[key]=key==='requirements'?value.replace(/\u0000/g,'').trim():safeLine(value)}
  for(const key of required)if(!data[key])return err('Please provide '+labels[key].toLowerCase()+'.');
+ if(!countryNames.has(data.country))return err('Please select a valid country or region.');
  if(data.requirements.length<15)return err('Please provide at least 15 characters describing your requirement.');
  if(!emailValid(data.email))return err('Please enter a valid work email address.');
  if(data.website){try{const u=new URL(data.website);if(!['https:','http:'].includes(u.protocol)||u.username||u.password)throw Error()}catch{return err('Please enter a website URL beginning with https:// or http://.')}}
@@ -50,7 +54,23 @@ async function smtpSend({kind,data,reference}){
   return true;
  }finally{transport.close()}
 }
-export async function handle(request,send=smtpSend){
+const smtpConfigured=()=>Boolean(process.env.MTS_SMTP_HOST&&process.env.MTS_SMTP_USER&&process.env.MTS_SMTP_PASSWORD);
+async function storeEnquiry(record){
+ const token=process.env.MTS_ENQUIRIES_READ_WRITE_TOKEN;
+ if(!token)throw Object.assign(new Error('Private inbox not configured'),{code:'STORE_CONFIG'});
+ const {put,head}=await import('@vercel/blob');
+ const prefix=process.env.VERCEL_ENV==='production'?'enquiries':'qa-preview';
+ const path=prefix+'/'+record.kind+'/'+record.reference+'.json';
+ try{
+  await put(path,JSON.stringify(record,null,2),{access:'private',token,contentType:'application/json',addRandomSuffix:false,allowOverwrite:false,abortSignal:AbortSignal.timeout(10000)});
+  return {stored:true,already:false};
+ }catch(error){
+  // A duplicate or uncertain response can only be accepted if the original object exists.
+  try{await head(path,{token,abortSignal:AbortSignal.timeout(4000)});return {stored:true,already:true}}
+  catch{throw Object.assign(new Error('Private inbox could not confirm storage'),{code:'STORE_UNCONFIRMED'})}
+ }
+}
+export async function handle(request,{store=storeEnquiry,send=smtpSend,mailEnabled=smtpConfigured()}={}){
  if(request.method!=='POST')return response(request,err('This endpoint accepts enquiries submitted through the website.',405));
  let requestURL;try{requestURL=new URL(request.url);const origin=new URL(request.headers.get('origin')||request.headers.get('referer')||'');if(origin.origin!==requestURL.origin)return response(request,err('Please submit the form from our website.',403))}catch{return response(request,err('Please submit the form from our website.',403))}
  if(Number(request.headers.get('content-length')||0)>cap)return response(request,err('The enquiry is too long.',413));
@@ -68,22 +88,24 @@ export async function handle(request,send=smtpSend){
   raw=type==='application/json'?JSON.parse(body):Object.fromEntries(new URLSearchParams(body));
  }catch{return response(request,err('Please check your form data.'))}
  const verified=validate(raw);if(!verified.ok)return response(request,{...verified,kind:raw?.kind});
- const key=hash(verified.kind+'\0'+JSON.stringify(verified.data));
+ const supplied=typeof raw.request_id==='string'&&/^[a-f0-9-]{36}$/i.test(raw.request_id)?raw.request_id:randomUUID();
+ const key=hash(verified.kind+'\0'+supplied+'\0'+JSON.stringify(verified.data));
+ const reference='MTS-'+key.slice(0,20).toUpperCase();
  const previous=recent.get(key);
- if(previous?.state==='accepted')return response(request,{ok:true,reference:previous.reference,status:200,kind:verified.kind});
- if(previous)return response(request,{...err('We could not confirm the previous attempt yet. Please contact us directly before resubmitting.',409),kind:verified.kind});
- const reference='MTS-'+randomUUID().slice(0,8).toUpperCase();
+ if(previous?.state==='accepted')return response(request,{ok:true,reference,status:200,kind:verified.kind});
+ if(previous?.state==='sending')return response(request,{...err('Your earlier request is still being processed. Please wait briefly before trying again.',409),kind:verified.kind});
  recent.set(key,{state:'sending',reference,expires:now+10*60*1000});
- try{
-  const accepted=await send({...verified,reference});
-  if(accepted!==true)throw Object.assign(new Error('Not accepted'),{code:'NOT_ACCEPTED'});
-  recent.set(key,{state:'accepted',reference,expires:now+10*60*1000});
-  return response(request,{ok:true,reference,status:200,kind:verified.kind});
- }catch(error){
-  // No user-submitted data or SMTP secrets in diagnostics. A timeout can be ambiguous.
-  console.error('MTS enquiry delivery',reference,typeof error?.code==='string'?error.code:'FAILED');
-  if(error?.code==='CONFIG')recent.delete(key);else recent.set(key,{state:'unconfirmed',reference,expires:now+10*60*1000});
-  return response(request,{...err('We could not confirm delivery of your enquiry. Your details remain in the form. Please copy your enquiry or contact us directly. Reference: '+reference+'.',503),kind:verified.kind});
+ const record={kind:verified.kind,data:verified.data,reference,receivedAt:new Date().toISOString(),privacyAcknowledged:true,mailNotification:mailEnabled?'optional-notification':'not-configured'};
+ let saved=false,already=false,mailed=false;
+ try{const r=await store(record);saved=r?.stored===true;already=r?.already===true}catch(error){console.error('MTS private inbox',reference,error?.code==='STORE_CONFIG'?'STORE_CONFIG':'STORE_FAILED')}
+ if(mailEnabled&&saved&&!already){
+  try{mailed=await send(record)===true}catch{console.error('MTS optional email notification',reference,'NOT_CONFIRMED')}
  }
+ if(saved){
+  recent.set(key,{state:'accepted',reference,expires:now+10*60*1000});
+  return response(request,{ok:true,reference,status:200,kind:verified.kind,emailNotification:mailed?'accepted':'not-confirmed'});
+ }
+ recent.delete(key);
+ return response(request,{...err('We could not confirm receipt. Your details remain in the form. You may retry or contact us directly. Reference: '+reference+'.',503),kind:verified.kind});
 }
 export default {fetch:request=>handle(request)};
