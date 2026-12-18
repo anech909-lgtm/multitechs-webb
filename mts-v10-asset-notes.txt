@@ -1,0 +1,8 @@
+Multi Techs Solutions — Motion identity asset notes
+Three new wide backdrop illustrations were custom generated with ImageGen as restrained, photo-realistic visual concepts, not photographs of company premises or client installations:
+- mts-v10-bg-engineering.webp: dark fiber-optic interconnection facility, oblique rack faces and blue patch cabling, left negative space.
+- mts-v10-bg-automation.webp: cinematic macro of fiber-optic strands at an engineering test station, left negative space.
+- mts-v10-bg-cloud.webp: dark contemporary data-center exterior with perforated ventilation grilles at dusk.
+mts-v10-art.py contains original Blender geometry and lighting for nine bespoke transparent 3D render assets. WebP files are compressed production exports. The 3D case-study illustrations depict solution scenarios, not screenshots of delivered client systems.
+Instrument Sans, copyright 2022 The Instrument Sans Project Authors, obtained from the official Google Fonts repository (ofl/instrumentsans), SIL Open Font License 1.1. License included.
+Technology motion visuals are original canvas code in mts-v10-experience.js. No Cauders assets or content used.
