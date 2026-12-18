@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "node mts-v5-build.mjs",
+  "buildCommand": "node mts-v6-build.mjs",
   "outputDirectory": "redesign-dist",
   "trailingSlash": true,
   "redirects": [
