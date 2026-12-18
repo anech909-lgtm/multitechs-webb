@@ -1,0 +1,122 @@
+{
+  "framework": null,
+  "buildCommand": "node mts-build.mjs",
+  "outputDirectory": "redesign-dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/creative-services",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/creative-services/",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/digital-marketing",
+      "destination": "/services/web-presence-content/",
+      "permanent": true
+    },
+    {
+      "source": "/digital-marketing/",
+      "destination": "/services/web-presence-content/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-funnel-optimization",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-funnel-optimization/",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/crm-business-systems",
+      "destination": "/services/business-systems-crm/",
+      "permanent": true
+    },
+    {
+      "source": "/crm-business-systems/",
+      "destination": "/services/business-systems-crm/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-automation",
+      "destination": "/services/ai-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-automation/",
+      "destination": "/services/ai-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/web-development",
+      "destination": "/services/web-development/",
+      "permanent": true
+    },
+    {
+      "source": "/web-development/",
+      "destination": "/services/web-development/",
+      "permanent": true
+    },
+    {
+      "source": "/lead-generation",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/lead-generation/",
+      "destination": "/services/digital-platforms/",
+      "permanent": true
+    },
+    {
+      "source": "/seo",
+      "destination": "/services/web-presence-content/",
+      "permanent": true
+    },
+    {
+      "source": "/seo/",
+      "destination": "/services/web-presence-content/",
+      "permanent": true
+    },
+    {
+      "source": "/growth-strategy",
+      "destination": "/services/it-consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/growth-strategy/",
+      "destination": "/services/it-consulting/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/mts-(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
