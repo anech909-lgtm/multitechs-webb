@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "node mts-v6-build.mjs",
+  "buildCommand": "node mts-v8-build.mjs",
   "outputDirectory": "redesign-dist",
   "trailingSlash": true,
   "redirects": [
@@ -128,5 +128,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/enquiry.mjs": {
+      "maxDuration": 30
+    }
+  }
 }
